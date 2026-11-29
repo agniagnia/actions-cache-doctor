@@ -27,7 +27,7 @@
 | Wheel installation | PASS with runtime dependency supplied from the preinstalled environment |
 | Installed CLI smoke test | PASS — four expected findings on the intentionally unsafe example |
 | Ruff | NOT RUN — Ruff was not installed in the isolated build environment and network access was unavailable |
-| GitHub-hosted CI | PASS — [run #46240795122](https://github.com/agniagnia/actions-cache-doctor/actions/runs/46240795122); tests, Ruff, and package build completed successfully |
+| GitHub-hosted CI | PASS — [matrix run #46244044840](https://github.com/agniagnia/actions-cache-doctor/actions/runs/46244044840); pytest, Ruff, and package build passed on Python 3.10, 3.11, 3.12, and 3.13 |
 | PyPI publication | NOT PUBLISHED — release/tag requires explicit maintainer approval |
 
 The wheel installation smoke test used the built wheel and the environment's existing PyYAML installation. A clean isolated dependency-resolution install was not possible offline. The package is not yet published to PyPI; until the first approved release, follow the source-install instructions in `README.md`.
