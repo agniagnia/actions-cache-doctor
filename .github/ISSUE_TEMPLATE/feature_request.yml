@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest a rule, integration, or workflow analysis improvement.
+title: "feature: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: Describe the real workflow pattern and why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Minimal example
+      description: Include a minimized workflow snippet with secrets removed.
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected analysis
+    validations:
+      required: true

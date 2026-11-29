@@ -1,0 +1,16 @@
+name: Example with cache problems
+on:
+  pull_request_target:
+jobs:
+  publish:
+    cache-mode: write
+    steps:
+      - uses: actions/cache@v4
+        with:
+          path: |
+            .env
+            node_modules
+          key: static-key
+          restore-keys: |
+            broad-
+      - run: npm publish

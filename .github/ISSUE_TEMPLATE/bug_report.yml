@@ -1,0 +1,24 @@
+name: Bug report
+description: Report an incorrect finding or a crash.
+title: "bug: "
+labels: [bug]
+body:
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal workflow example
+      description: Remove secrets and private information before posting.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Cache Doctor version
+    validations:
+      required: true

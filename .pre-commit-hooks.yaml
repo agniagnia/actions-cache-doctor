@@ -1,0 +1,8 @@
+- id: cache-doctor
+  name: Actions Cache Doctor
+  description: Analyze GitHub Actions cache configuration.
+  entry: cache-doctor
+  language: python
+  types: [yaml]
+  files: ^\.github/workflows/.*\.ya?ml$
+  args: [--fail-on, warning]
