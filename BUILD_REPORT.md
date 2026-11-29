@@ -30,7 +30,7 @@
 | GitHub-hosted CI | PASS — [run #46240795122](https://github.com/agniagnia/actions-cache-doctor/actions/runs/46240795122); tests, Ruff, and package build completed successfully |
 | PyPI publication | NOT PUBLISHED — release/tag requires explicit maintainer approval |
 
-The wheel installation smoke test used the built wheel and the environment's existing PyYAML installation. A clean isolated dependency-resolution install was not possible offline; normal `pip install actions-cache-doctor` will resolve PyYAML from PyPI when network access is available.
+The wheel installation smoke test used the built wheel and the environment's existing PyYAML installation. A clean isolated dependency-resolution install was not possible offline. The package is not yet published to PyPI; until the first approved release, follow the source-install instructions in `README.md`.
 
 ## Important limitations
 
