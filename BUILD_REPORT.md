@@ -27,7 +27,7 @@
 | Wheel installation | PASS with runtime dependency supplied from the preinstalled environment |
 | Installed CLI smoke test | PASS — four expected findings on the intentionally unsafe example |
 | Ruff | NOT RUN — Ruff was not installed in the isolated build environment and network access was unavailable |
-| GitHub-hosted CI | Pending first source push; check the Actions tab after the initial commit |
+| GitHub-hosted CI | PASS — [run #46240795122](https://github.com/agniagnia/actions-cache-doctor/actions/runs/46240795122); tests, Ruff, and package build completed successfully |
 | PyPI publication | NOT PUBLISHED — release/tag requires explicit maintainer approval |
 
 The wheel installation smoke test used the built wheel and the environment's existing PyYAML installation. A clean isolated dependency-resolution install was not possible offline; normal `pip install actions-cache-doctor` will resolve PyYAML from PyPI when network access is available.
@@ -42,9 +42,7 @@ The wheel installation smoke test used the built wheel and the environment's exi
 
 ## Next release gates
 
-1. Complete the initial public source commit and verify the repository contents.
-2. Review the GitHub Actions CI run and repair any failures.
-3. Review findings against a diverse sample of real, public workflows and tune false positives.
-4. Obtain external review, especially for security-related rules.
-5. Configure PyPI Trusted Publishing for the repository/environment.
-6. Publish only after explicit maintainer approval.
+1. Review findings against a diverse sample of real, public workflows and tune false positives.
+2. Obtain external review, especially for security-related rules.
+3. Configure PyPI Trusted Publishing for the repository/environment.
+4. Publish only after explicit maintainer approval.
