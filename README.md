@@ -3,11 +3,9 @@
 **A focused linter for GitHub Actions cache correctness, efficiency, and security.**
 
 [![CI](https://github.com/agniagnia/actions-cache-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/agniagnia/actions-cache-doctor/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/actions-cache-doctor)](https://pypi.org/project/actions-cache-doctor/)
-[![Python](https://img.shields.io/pypi/pyversions/actions-cache-doctor)](https://pypi.org/project/actions-cache-doctor/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-> **Project status: alpha (0.1.0).** Rules are heuristic static analysis, not a proof that a workflow is safe or optimal. Review findings before changing a production pipeline.
+> **Project status: alpha (0.1.0, source-only preview).** The package is not published to PyPI yet. Rules are heuristic static analysis, not a proof that a workflow is safe or optimal. Review findings before changing a production pipeline.
 
 ## Why?
 
@@ -17,11 +15,15 @@ GitHub documents these cache behaviors and their security implications. Actions 
 
 ## Install
 
+The PyPI package is not published yet. To try the current source:
+
 ```bash
-python -m pip install actions-cache-doctor
+git clone https://github.com/agniagnia/actions-cache-doctor.git
+cd actions-cache-doctor
+python -m pip install .
 ```
 
-Or run from source:
+For development and tests:
 
 ```bash
 python -m pip install -e '.[dev]'
